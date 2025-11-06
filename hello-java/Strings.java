@@ -36,7 +36,6 @@ public class Strings {
         var age = 16;
         System.out.println(String.format("Tengo %d años", age)); // %s Strings, %f numeros decimales, %d Int.
 
-
         var name = "Juan";
 
         System.out.println("Hola " +  name);
@@ -49,6 +48,8 @@ public class Strings {
         System.out.println(" Hola me llamo juan".replace(" ", "-"));
         System.out.println("Juan".equals(name));
         System.out.println("Juan".length() == "Sant".length());
+
+        
 
     }
 }
