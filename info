@@ -1,0 +1,15 @@
+Java es un lenguaje que utiliza una maquina virtual, eso significa que compila el codigo antes de ejecutarlo pero no lo traduce a 1 y 0 sino que lo traduce a bytecode.
+
+- Java
+    Ejecutable con soporte a largo plazo.
+    Para usuarios que necesitan ejecutar programas de java en su maquina.
+
+- Java Open JDK
+    Kit de desarrollo de Java.
+    Para poder desarrollar, compilar, ejecutar un programa con java.
+
+- Java SE
+    
+
+- Java EE Enterprice edition.
+    para empresas.
